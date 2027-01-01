@@ -17,13 +17,13 @@
 <body>
   <h1>Privacy Policy — Where's the Money!</h1>
   <div class="meta">
-    <strong>Version:</strong> 2027.1.1<br />
+    <strong>Version:</strong> 2027.1.2<br />
     <strong>App:</strong> Where's the Money! (<code>com.aistudio.yourmoney.nvgfin</code>)<br />
     <strong>See also:</strong> <a href="terms-and-conditions">Terms and Conditions</a>
   </div>
 
   <h2>1. Overview</h2>
-  <p><strong>1.1 About This Policy.</strong> This policy explains how Where’s the Money! (package com.aistudio.yourmoney.nvgfin) handles information. The app is a personal record-keeping tool. Your financial records are kept in an encrypted database on your phone and are not stored on our servers in a form we can read. The one time records pass through our servers is optional family sharing (4.2), and they are encrypted on your phone first. The app has no ads, ad SDKs or data brokers, and we do not sell personal information.</p>
+  <p><strong>1.1 About This Policy.</strong> This policy explains how Where’s the Money! (package com.aistudio.yourmoney.nvgfin) handles information. The app is a personal record-keeping tool. Your financial records are kept in an encrypted database on your phone and are not stored on our servers in a form we can read. Two optional features send things you choose through our servers, family sharing (4.2) and Postbox (4.3), and they are encrypted on your phone first. The app has no ads, ad SDKs or data brokers, and we do not sell personal information.</p>
   <p><strong>1.2 Google Sign-In.</strong> You sign in with a Google account so that your profile, backups, free trial and any subscription belong to you.</p>
 
   <h2>2. What the App Does Not Do</h2>
@@ -50,10 +50,17 @@
   <p>• What you share is encrypted on your phone (AES-256-GCM). The key is only in the invite you send, so we cannot read it. Anyone who gets an open invite can join, so send it only to people you trust.</p>
   <p>• Google Firebase stores the encrypted copy, the user IDs in the family, and dates and sizes.</p>
   <p>• Turn something off and it is removed from the family the next time the app is open and online. Leaving removes everything you shared; if you started the family, it ends for everyone. People may remember or have copied what they already saw.</p>
+  <p><strong>4.3 Postbox: Messages, Groups &amp; Split Bills.</strong> Postbox is optional. Nothing is sent until you add a buddy or join a group.</p>
+  <p>• Buddies and group members see your name, photo, UPI ID if you add it, and the messages, expenses, places and “paid” marks you send there. They never see your other records or your live location.</p>
+  <p>• Messages are encrypted on your phone (AES-256-GCM). The key is only on members’ phones, in their backups and in the code you show or send, so we cannot read them. Anyone who gets an open group code can join.</p>
+  <p>• Google Firebase holds an encrypted message until it is delivered, then it is erased. It also stores user IDs, who sent to whom, dates and sizes.</p>
+  <p>• Chats stay on members’ phones and in your own Drive backup if you use it. Deleting, or closing your account, cannot take back what others already received.</p>
+  <p>• NFC works only while the Add a buddy page is open. A trip’s place name is sent to Wikipedia to find a photo.</p>
+  <p>• If you report a message, we receive its text in a form we can read, without names.</p>
 
   <h2>5. Optional Device Features</h2>
   <p><strong>5.1 Notifications.</strong> If you allow Notification Access, the app reads payment notifications on your phone to draft entries. Chats, OTPs and promotions are ignored. The amount, merchant, date, bank and similar details are saved on your phone; the full notification text is not kept.</p>
-  <p><strong>5.2 Location, Receipts, QR Codes &amp; Microphone.</strong> Location is optional and pins entries to your Spend Map. Google Maps draws the map, and your phone’s location service may look up a place name. Receipts are read on your phone. Google Play services provides the QR scanner; the payee and amount go to the UPI app you choose. The microphone is used only while you use voice. Your phone’s speech service, often Google’s, turns speech into text and may use the internet under its own terms. The app does not keep your audio.</p>
+  <p><strong>5.2 Location, Receipts, QR Codes &amp; Microphone.</strong> Location is optional and pins entries to your Spend Map. Google Maps draws the map, and your phone’s location service may look up a place name. Receipts are read on your phone. Google Play services provides the QR scanner; the payee and amount go to the UPI app you choose, also when you pay a buddy. If you split an expense, its place can be filled in and is shared with that chat; you can remove it first. The microphone is used only while you use voice. Your phone’s speech service, often Google’s, turns speech into text and may use the internet under its own terms. The app does not keep your audio.</p>
 
   <h2>6. Services the App Connects To</h2>
   <p><strong>6.1 Voice Assistant.</strong> The optional Qwen 3.5 model is downloaded from Hugging Face and then runs on your phone, so there is no cloud AI.</p>
@@ -64,7 +71,7 @@
 
   <h2>7. Security, Keeping &amp; Deleting</h2>
   <p><strong>7.1 Security.</strong> The app uses an encrypted database, Android Keystore, encrypted connections and an optional biometric lock. No method is completely secure, so please keep your phone and Google account protected.</p>
-  <p><strong>7.2 Deletion.</strong> Records stay on your phone until you delete them or uninstall the app. Settings → Legal &amp; Privacy → Delete My Account &amp; Cloud Data removes your records, your sign-in account, anything you share with a family, the backup key and this app’s Drive backups. Kept after deletion, to prevent misuse and meet billing duties: trial dates with the email hash, and subscription and purchase-token records. Google may keep its own system copies for a limited time. Uninstalling alone does not remove Drive backups or your account; see <a href="account-deletion">Account &amp; Data Deletion</a>.</p>
+  <p><strong>7.2 Deletion.</strong> Records stay on your phone until you delete them or uninstall the app. Settings → Legal &amp; Privacy → Delete My Account &amp; Cloud Data removes your records, your sign-in account, anything you share with a family, your Postbox chats and messages waiting for you, the backup key and this app’s Drive backups. Kept after deletion, to prevent misuse and meet billing duties: trial dates with the email hash, and subscription and purchase-token records. Google may keep its own system copies for a limited time. Uninstalling alone does not remove Drive backups or your account; see <a href="account-deletion">Account &amp; Data Deletion</a>.</p>
 
   <h2>8. Your Choices &amp; Contact</h2>
   <p><strong>8.1 Your Rights.</strong> You can export your data, turn off any optional feature, or delete your account at any time. Depending on where you live, laws such as India’s DPDP Act 2023, the GDPR or the CCPA may give you further rights, such as access, correction, withdrawal of consent and complaint. The app is meant for adults and is not directed at children.</p>
