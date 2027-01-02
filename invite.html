@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src https://getpog.com; script-src 'sha256-PPavy61hXj26XrAPOMIuVzwWk/rTZzRoW8+Cs/S8lAY='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex" />
   <meta name="referrer" content="no-referrer" />
@@ -19,6 +20,9 @@
     a:focus-visible { outline: 3px solid #17150f; outline-offset: 2px; }
     .go { background: #ffc83d; }
     .get { background: #ebe8df; margin-top: 12px; }
+    .by { margin: 26px 0 0; text-align: center; font-size: 15px; }
+    .by a { display: inline-block; padding: 0; margin-top: 8px; border-radius: 9px; }
+    .by img { display: block; height: 36px; border-radius: 9px; }
     [hidden] { display: none; }
     @media (prefers-color-scheme: dark) { main { background: #000; color: #f7f5f0; } p { color: #b8b3a7; } .get { background: #1e1d1a; color: #f7f5f0; } }
   </style>
@@ -31,6 +35,7 @@
     <a class="go" id="open" href="#">Open the app</a>
     <a class="get" href="https://play.google.com/store/apps/details?id=com.aistudio.yourmoney.nvgfin">Get it on Google Play</a>
     <p id="after" style="margin: 18px 0 0; font-size: 15px">New here? Install the app and sign in, then tap the link in your chat again. The invite works for one day.</p>
+    <div class="by"><p style="margin: 0">Proudly presented by</p><a href="https://getpog.com/"><img src="https://getpog.com/assets/brand/getpog-logo.svg" alt="GetPog!" width="131" height="36"></a></div>
   </main>
   <script>
     // The code after the # stays in this browser. It is never sent to a server.

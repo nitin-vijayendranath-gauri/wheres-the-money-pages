@@ -4,7 +4,9 @@
 
 The legal and support pages for [Where's the Money!](https://play.google.com/store/apps/details?id=com.aistudio.yourmoney.nvgfin), an Android money tracker. Google Play and the app link to them.
 
-**Live site:** https://nitin-vijayendranath-gauri.github.io/wheres-the-money-pages/
+**These pages now live at https://getpog.com/wheres-the-money/.** The copies here stay up because app versions before V81 link to them.
+
+**Old address:** https://nitin-vijayendranath-gauri.github.io/wheres-the-money-pages/
 
 | Page | What it is for |
 | :--- | :--- |
